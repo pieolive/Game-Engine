@@ -1,0 +1,6 @@
+pygame-ce>=2.5
+moderngl>=5.10
+numpy>=1.26
+glcontext>=3.0
+pyglm>=2.7
+pytest>=8.0
