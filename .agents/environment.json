@@ -1,0 +1,3 @@
+{
+  "install": "sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q libegl1 libgles2 libgl1 libsdl2-2.0-0 python3-venv >/dev/null && (test -x .venv/bin/python || python3 -m venv .venv) && .venv/bin/pip install -q --upgrade pip && .venv/bin/pip install -q -r requirements.txt && (grep -qxF 'export SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy' ~/.bashrc || echo 'export SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy' >> ~/.bashrc)"
+}
